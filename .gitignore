@@ -48,3 +48,12 @@ RemoteSystemsTempFiles/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Local tooling and working files (never committed)
+AGENTS.md
+*.zip
+*.tgz
+tmp/
+.agx.index/
+.freebuff/
+docs/paper/
